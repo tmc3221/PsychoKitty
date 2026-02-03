@@ -1,2 +1,2 @@
 # PsychoKitty
-TUI Visualzer -> Live Rendered Light Show
+TUI Visualizer -> Live Rendered Light Show

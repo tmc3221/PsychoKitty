@@ -1,41 +1,83 @@
-# Prerequisites
-*.d
+##############################
+# Build directories
+##############################
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+Makefile
+cmake_install.cmake
 
-# Compiled Object files
-*.slo
-*.lo
+##############################
+# Project binaries
+##############################
+bin/
+*.out
+*.exe
+*.app
+
+##############################
+# Object files
+##############################
 *.o
 *.obj
+*.lo
+*.slo
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
+##############################
+# Libraries
+##############################
 *.so
 *.dylib
 *.dll
+*.a
+*.lib
+*.lai
+*.la
 
-# Fortran module files
+##############################
+# Debug files
+##############################
+*.pdb
+*.ilk
+*.dwo
+
+##############################
+# Precompiled headers
+##############################
+*.gch
+*.pch
+
+##############################
+# Dependency files
+##############################
+*.d
+
+##############################
+# Fortran modules (safe to keep)
+##############################
 *.mod
 *.smod
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+##############################
+# Audio assets (large)
+##############################
+wav/
+*.wav
 
-# Executables
-*.exe
-*.out
-*.app
+##############################
+# OS junk
+##############################
+.DS_Store
+Thumbs.db
 
-# debug information files
-*.dwo
+##############################
+# Editor/IDE files
+##############################
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
